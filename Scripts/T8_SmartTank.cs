@@ -36,9 +36,9 @@ public class T8_SmartTank : AITank
     public float fleeingDisengageDelay = 1f;
     public float evasionDistance = 25f;
     [Range(0f, 1f)]
-    public float evasionSpeed = 0.2f;
-    public float evasionTimeout = 0.1f;
-    public float counterfireDelayAfterShot = 0.4f;
+    public float evasionSpeed = 0.4f;
+    public float evasionTimeout = 1.25f;
+    public float counterfireDelayAfterShot = 0.85f;
     public float enemyMemoryDuration = 10f;
     public float retreatDistanceAfterPickup = 14f;
     public float retreatDuration = 3f;
